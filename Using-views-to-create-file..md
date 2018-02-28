@@ -76,7 +76,7 @@ reporting.example.options:
 * column_sizes - sizes of columns; index start from 0 - value of each element is column width
 
 # Example of service usage inside Action of Symfony Controller
-```
+```php
 
 public function reportAction()
 {
