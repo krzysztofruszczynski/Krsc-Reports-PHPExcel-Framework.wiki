@@ -76,3 +76,20 @@ reporting.example.options:
 * column_sizes - sizes of columns; index start from 0 - value of each element is column width
 
 # Example of service usage inside Action of Symfony Controller
+```
+
+public function reportAction()
+{
+    $excelService = $this->get('reporting.example');
+    $excelService->setData(array(
+        0 => 
+            array ( 0 => 'Column 1 Row 1', 1 => 'Column 2 Row 1', 2 => 'Column 3 Row 1', 3 => 'Column 4 Row 1', 4 => 'Column 5 Row 1', 5 => 'Column 6 Row 1', 6 => 'Column 7 Row 1', 7 => 'Column 8 Row 1')
+        1 => 
+            array ( 0 => 'Column 1 Row 2', 1 => 'Column 2 Row 2', 2 => 'Column 3 Row 2', 3 => 'Column 4 Row 2', 4 => 'Column 4 Row 2', 5 => 'Column 5 Row 2', 6 => 'Column 6 Row 2', 7 => 'Column 7 Row 2')
+    ));
+    $excelService->createReport();
+
+    return new Response();
+}
+
+```
