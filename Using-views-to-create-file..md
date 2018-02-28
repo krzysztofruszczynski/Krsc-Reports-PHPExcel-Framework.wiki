@@ -46,3 +46,27 @@ Every view have to extend KrscReports\Views\AbstractView class. Currently librar
 * KrscReports\Views\CompositeView - it can store theoretically unlimited number of other views. Each view can be configured separately before adding it to composite or later by using reference
 
 ## Setting View object properties
+
+```yaml
+reporting.example.options:
+    document_properties:
+        LastModifiedBy: reporting.property.setLastModifiedBy
+        Title: reporting.example.property.title
+        Subject: reporting.example.property.subject
+        Description: reporting.example.property.description
+        Keywords: reporting.example.property.keywords
+        Category: reporting.example.property.category
+    filters: [label.example.filter1, label.example.filter2]
+    column_sizes:
+    # key: number of column (starts from 0), value - size
+        0: 20
+        1: 20
+        2: 25
+        3: 25
+        4: 25
+        5: 10
+        6: 18
+        7: 15
+
+    translator_domain: messages
+```
