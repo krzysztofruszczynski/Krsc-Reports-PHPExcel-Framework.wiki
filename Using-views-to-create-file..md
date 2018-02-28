@@ -57,8 +57,8 @@ reporting.example.options:
         Keywords: reporting.example.property.keywords
         Category: reporting.example.property.category
     filters: [label.example.filter1, label.example.filter2]
+    translator_domain: messages
     column_sizes:
-    # key: number of column (starts from 0), value - size
         0: 20
         1: 20
         2: 25
@@ -68,5 +68,11 @@ reporting.example.options:
         6: 18
         7: 15
 
-    translator_domain: messages
+    
 ```
+* document_properties - properties of file (can be seen in Excel when properties are displayed)
+* filters - name of columns with filters (can be translated like normal columns)
+* translator_domain - translator domain for filters
+* column_sizes - sizes of columns; index start from 0 - value of each element is column width
+
+# Example of service usage inside Action of Symfony Controller
