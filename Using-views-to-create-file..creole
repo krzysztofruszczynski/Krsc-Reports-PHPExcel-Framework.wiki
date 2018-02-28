@@ -10,10 +10,11 @@ Every view have to extend KrscReports\Views\AbstractView class. Currently librar
 # Service
 Project is adapted to be used by Symfony and work with its service architecture. Therefore KrscReports\Service class is implemented. This class can be used to create any kind of report. Due to its configuration mechanisms, we are able to customize many features of report.
 ## Example YAML configuration
-`    reporting.example:
-        class: KrscReports\Service
-        # arguments: array with columns, translator service instance (optional), translator domain
-        arguments: ['%reporting.example.columns%', '@KrscReports\ColumnTranslatorService', reporting]
-        calls:
-            - [setFileName, ['%reporting.example.file_name%']] 
-            - [setReportView, ['@KrscReports\Views\SingleTable', '%reporting.example.options%']]`
+
+reporting.example:
+    class: KrscReports\Service
+    # arguments: array with columns, translator service instance (optional), translator domain
+    arguments: ['%reporting.example.columns%', '@KrscReports\ColumnTranslatorService', reporting]
+    calls:
+        - [setFileName, ['%reporting.example.file_name%']]
+        - [setReportView, ['@KrscReports\Views\SingleTable', '%reporting.example.options%']]
