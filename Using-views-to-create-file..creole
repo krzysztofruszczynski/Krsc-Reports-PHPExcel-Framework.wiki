@@ -16,5 +16,5 @@ reporting.example:
     # arguments: array with columns, translator service instance (optional), translator domain
     arguments: ['%reporting.example.columns%', '@KrscReports\ColumnTranslatorService', reporting]
     calls:
-        - [setFileName, ['%reporting.example.file_name%']]
-        - [setReportView, ['@KrscReports\Views\SingleTable', '%reporting.example.options%']]
+       - [setFileName, ['%reporting.example.file_name%']]
+       - [setReportView, ['@KrscReports\Views\SingleTable', '%reporting.example.options%']]
