@@ -45,6 +45,7 @@ Every view have to extend KrscReports\Views\AbstractView class. Currently librar
 * KrscReports\Views\SingleTableWithGraphs - in addition to single table, it allows to create graph with source data from that table
 * KrscReports\Views\CompositeView - it can store theoretically unlimited number of other views. Each view can be configured separately before adding it to composite or later by using reference
 
+You are able to write your own view in your code (also extending from KrscReports\Views\AbstractView class).
 ## Setting View object properties
 
 ```yaml
