@@ -1,1 +1,2 @@
-Welcome to the Krsc-Reports-PHPExcel-Framework wiki!
+# Welcome to the KrscReports wiki!
+If you are new to this library and want to make normal excel reports (tables, tables with graphs or filters) fast, [[this tutorial about views|1.-Using-views-to-create-file]] is recommended. If you want to create more customized reports, use [[this report about logic behind KrscReports|2.-Create-reports-without-using-views-(old-way)-or-creating-own-views]].
